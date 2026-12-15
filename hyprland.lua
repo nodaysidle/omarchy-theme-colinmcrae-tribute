@@ -58,7 +58,7 @@ hl.config({
       },
       text_color = "rgb(FFF200)", -- 555 Neon Yellow active tab title
       text_color_inactive = "rgba(F2F5F899)",
-      blur = true,
+      blur = false,
       gradient_rounding = 10,
     },
   },
@@ -76,48 +76,16 @@ hl.config({
     dim_special = 0.35,
 
     blur = {
-      enabled = true,
-      size = 6,
-      passes = 2,
-      brightness = 1.16,
-      contrast = 1.16,
-      vibrancy = 0.82,
-      vibrancy_darkness = 0.40,
-      noise = 0.003,
-
-      popups = true,
-      popups_ignorealpha = 0.2,
-      special = true,
-      input_methods = true,
-      input_methods_ignorealpha = 0.2,
-      new_optimizations = true,
-      ignore_opacity = true,
-      xray = false,
+      enabled = false,
     },
 
     -- ── Specular Inner Rim Light ──
     glow = {
-      enabled = true,
-      range = 10,
-      render_power = 3,
-      color = {
-        colors = { "rgba(FFF20038)", "rgba(1255CC1F)" }, -- Neon Yellow into Sonic Blue sheen
-        angle = 90,
-      },
-      color_inactive = {
-        colors = { "rgba(1255CC14)", "rgba(00000000)" },
-        angle = 90,
-      },
+      enabled = false,
     },
 
     shadow = {
-      enabled = true,
-      range = 18,
-      render_power = 4,
-      color = { colors = { "rgba(00000038)", "rgba(00000085)" }, angle = 90 },
-      color_inactive = { colors = { "rgba(00000020)", "rgba(00000050)" }, angle = 90 },
-      offset = { 0, 3 },
-      scale = 0.95,
+      enabled = false,
     },
   },
 })
@@ -140,12 +108,11 @@ hl.animation({
 hl.animation({ leaf = "layersIn", enabled = true, speed = 3.5, bezier = "glassSettle", style = "fade" })
 hl.animation({ leaf = "layersOut", enabled = true, speed = 2, bezier = "glassDismiss", style = "fade" })
 
--- ── Window Translucency Rules ──
+-- ── Window Translucency Rules (Solid Opaque) ──
 o.window({ tag = "terminal" }, { tag = "-default-opacity", opacity = "1.0 1.0" })
-o.window({ tag = "default-opacity" }, { opacity = "0.93 0.90" })
-o.window({ tag = "chromium-based-browser" }, { opacity = "0.93 0.90" })
-o.window({ tag = "firefox-based-browser" }, { opacity = "0.93 0.90" })
+o.window({ tag = "default-opacity" }, { opacity = "1.0 1.0" })
+o.window({ tag = "chromium-based-browser" }, { opacity = "1.0 1.0" })
+o.window({ tag = "firefox-based-browser" }, { opacity = "1.0 1.0" })
 
 -- ── Layer Surface Blurs ──
--- omarchy-bar and the menus are blurred in ~/.config/hypr/looknfeel.lua.
-hl.layer_rule({ match = { namespace = "^(omarchy-notifications|omarchy-osd|omarchy-reminders)$" }, blur = true, ignore_alpha = 0.06 })
+hl.layer_rule({ match = { namespace = "^(omarchy-notifications|omarchy-osd|omarchy-reminders)$" }, blur = false })

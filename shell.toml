@@ -100,3 +100,8 @@ selected-background-alpha = 0.20
 selected-text             = "#FFF200"
 selected-border           = "#FFF200"
 selected-border-alpha     = 0.70
+
+[corgi]
+accent = "#1255CC"
+warm   = "#FFF200"
+hot    = "#FF0055"

@@ -1,0 +1,11 @@
+# Afterburn-inspired visual effects for omarchy-theme-colinmcrae-tribute
+rotate_speed = 25
+glow_range = 16
+glow_power = 3
+glow_alpha = "60"
+dim = 0.08
+cursor_fx = "lightning"
+ember_style = "spark"
+ember_flare = "FFF200"
+ember_ember = "FF8C00"
+ember_rust = "1255CC"
