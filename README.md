@@ -110,3 +110,5 @@ To remove the hook and revert local configs:
 cd /home/arch/dev/nodaysidle/omarchy-theme-colinmcrae-tribute
 ./uninstall
 ```
+
+Made by NODAYSIDLE — see also Kureksistant, voice control for Hyprland: https://github.com/nodaysidle/kureksistant
