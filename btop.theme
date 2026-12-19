@@ -17,8 +17,8 @@ theme[proc_misc]="#00D2FF"
 
 # Box outlines: Speedline Gold & Sonic Blue
 theme[cpu_box]="#D4AF37"
-theme[mem_box]="#1255CC"
-theme[net_box]="#1255CC"
+theme[mem_box]="#1359D5"
+theme[net_box]="#1359D5"
 theme[proc_box]="#D4AF37"
 
 theme[div_line]="#243854"
@@ -30,16 +30,16 @@ theme[temp_end]="#FF0055"
 
 # CPU graph: Deep Blue -> Sonic Blue -> 555 Neon Yellow
 theme[cpu_start]="#0A2A66"
-theme[cpu_mid]="#1255CC"
+theme[cpu_mid]="#1359D5"
 theme[cpu_end]="#FFF200"
 
 # Mem/Disk meters
 theme[free_start]="#0A2A66"
-theme[free_mid]="#1255CC"
+theme[free_mid]="#1359D5"
 theme[free_end]="#00E676"
 
 theme[cached_start]="#0A2A66"
-theme[cached_mid]="#1255CC"
+theme[cached_mid]="#1359D5"
 theme[cached_end]="#00D2FF"
 
 theme[available_start]="#D4AF37"
@@ -47,12 +47,12 @@ theme[available_mid]="#FF8C00"
 theme[available_end]="#FF0055"
 
 theme[used_start]="#0A2A66"
-theme[used_mid]="#1255CC"
+theme[used_mid]="#1359D5"
 theme[used_end]="#FFF200"
 
 # Network
 theme[download_start]="#0A2A66"
-theme[download_mid]="#1255CC"
+theme[download_mid]="#1359D5"
 theme[download_end]="#00D2FF"
 
 theme[upload_start]="#0A2A66"
@@ -60,6 +60,6 @@ theme[upload_mid]="#D4AF37"
 theme[upload_end]="#FFF200"
 
 # Process usage gradient
-theme[process_start]="#1255CC"
+theme[process_start]="#1359D5"
 theme[process_mid]="#D4AF37"
 theme[process_end]="#FFF200"

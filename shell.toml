@@ -14,14 +14,14 @@ size-horizontal  = 26
 size-vertical    = 28
 
 [hyprland]
-active-border            = "#1255CC"
+active-border            = "#1359D5"
 active-border-foreground = "#FFF200"
 
 [controls]
 # Normal controls in SWRT blue/gold accent
 normal-color        = "#70B8FF"
 normal-fill-alpha   = 0.05
-normal-border       = "#1255CC"
+normal-border       = "#1359D5"
 normal-border-width = 1
 normal-border-alpha = 0.35
 
@@ -62,7 +62,7 @@ border-alpha     = 0.80
 background       = "#04070D"
 background-alpha = 0.96
 text             = "#FFF200"
-border           = "#1255CC"
+border           = "#1359D5"
 border-alpha     = 0.85
 
 [notifications]
@@ -77,11 +77,11 @@ countdown        = "#FFF200"
 background                = "#070B14"
 background-alpha          = 0.94
 text                      = "#F2F5F8"
-border                    = "#1255CC"
+border                    = "#1359D5"
 border-alpha              = 0.85
 scrim                     = "#04070D"
 scrim-alpha               = 0.65
-selected-background       = "#1255CC"
+selected-background       = "#1359D5"
 selected-background-alpha = 0.20
 selected-text             = "#FFF200"
 selected-border           = "#FFF200"
@@ -91,17 +91,17 @@ selected-border-alpha     = 0.70
 background                = "#070B14"
 background-alpha          = 0.94
 text                      = "#F2F5F8"
-border                    = "#1255CC"
+border                    = "#1359D5"
 border-alpha              = 0.85
 scrim                     = "#04070D"
 scrim-alpha               = 0.65
-selected-background       = "#1255CC"
+selected-background       = "#1359D5"
 selected-background-alpha = 0.20
 selected-text             = "#FFF200"
 selected-border           = "#FFF200"
 selected-border-alpha     = 0.70
 
 [corgi]
-accent = "#1255CC"
+accent = "#1359D5"
 warm   = "#FFF200"
 hot    = "#FF0055"

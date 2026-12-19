@@ -13,7 +13,7 @@ local active_border_color = {
   colors = {
     "rgba(070B14F5)", -- Deep Stealth Cockpit Carbon
     "rgba(0B162EF5)", -- Subtle SWRT Midnight Blue transition
-    "rgba(1255CCEE)", -- SWRT Sonic Blue halo
+    "rgba(1359D5EE)", -- SWRT Sonic Blue halo
     "rgba(D4AF37FF)", -- Speedline Magnesium Gold
     "rgba(FFF200FF)", -- 555 Pure Neon Laser Tip
     "rgba(FF0055FF)", -- STi Cherry Red trailing spark
@@ -53,7 +53,7 @@ hl.config({
 
     groupbar = {
       col = {
-        active = "rgba(1255CC66)", -- Sonic Blue translucent tab
+        active = "rgba(1359D566)", -- Sonic Blue translucent tab
         inactive = "rgba(0B101D80)", -- Dark cockpit acrylic
       },
       text_color = "rgb(FFF200)", -- 555 Neon Yellow active tab title
