@@ -14,7 +14,7 @@ Extracted directly from high-resolution studio and stage photography of `P2 WRC`
 
 | Token | Hex | Role & Motorsport Origin |
 | :--- | :--- | :--- |
-| **World Rally Blue** | `#1255CC` | Metallic Sonic Mica Blue exterior body panels & wing |
+| **World Rally Blue** | `#1359D5` | Metallic Sonic Mica Blue exterior body panels & wing (accent; terminal blue `#3879ED`) |
 | **555 Neon Swirl** | `#FFF200` | State Express 555 crescent graphics & Pirelli bumper decals |
 | **Speedline Gold** | `#D4AF37` | 6-spoke Speedline magnesium rally wheels |
 | **STi Cherry Red** | `#FF0055` | STi fog cover badges & cockpit toggle circuit-breaker switches |
@@ -33,7 +33,7 @@ active_border = {
   colors = {
     "rgba(070B14F5)", -- Deep Stealth Cockpit Carbon
     "rgba(0B162EF5)", -- Subtle SWRT Midnight Blue transition
-    "rgba(1255CCEE)", -- SWRT Sonic Blue halo
+    "rgba(1359D5EE)", -- SWRT Sonic Blue halo
     "rgba(D4AF37FF)", -- Speedline Magnesium Gold
     "rgba(FFF200FF)", -- 555 Pure Neon Laser Tip
     "rgba(FF0055FF)", -- STi Cherry Red trailing spark

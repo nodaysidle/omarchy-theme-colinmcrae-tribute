@@ -2,7 +2,7 @@
 # Tribute to Colin McRae MBE & Nicky Grist — Subaru Impreza WRC97 (P2 WRC)
 mode = "dark"
 
-accent = "#1255CC"
+accent = "#1359D5"
 selection = "#1B3B6F"
 selection_foreground = "#F4F6FB"
 muted = "#4C6B99"
@@ -22,7 +22,7 @@ yellow = "#FFF200"
 orange = "#FF8C00"
 green = "#00E676"
 cyan = "#00D2FF"
-blue = "#1255CC"
+blue = "#3879ED"
 magenta = "#E040FB"
 brown = "#C5A059"
 
