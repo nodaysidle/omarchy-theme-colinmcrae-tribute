@@ -23,7 +23,7 @@ normal-color        = "#70B8FF"
 normal-fill-alpha   = 0.05
 normal-border       = "#1359D5"
 normal-border-width = 1
-normal-border-alpha = 0.35
+normal-border-alpha = 1.0
 
 # Hover cursor glows into 555 Racing Yellow
 hover-cursor-color        = "#FFF200"
@@ -63,7 +63,7 @@ background       = "#04070D"
 background-alpha = 0.96
 text             = "#FFF200"
 border           = "#1359D5"
-border-alpha     = 0.85
+border-alpha     = 0.95
 
 [notifications]
 background       = "#070B14"

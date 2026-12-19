@@ -10,7 +10,7 @@ theme[hi_fg]="#FFFFFF"
 theme[selected_bg]="#1B3B6F"
 theme[selected_fg]="#FFF200"
 
-theme[inactive_fg]="#4C6B99"
+theme[inactive_fg]="#5C7DAE"
 theme[graph_text]="#D4AF37"
 theme[meter_bg]="#141820"
 theme[proc_misc]="#00D2FF"
@@ -29,12 +29,12 @@ theme[temp_mid]="#FFF200"
 theme[temp_end]="#FF0055"
 
 # CPU graph: Deep Blue -> Sonic Blue -> 555 Neon Yellow
-theme[cpu_start]="#0A2A66"
+theme[cpu_start]="#1557D3"
 theme[cpu_mid]="#1359D5"
 theme[cpu_end]="#FFF200"
 
 # Mem/Disk meters
-theme[free_start]="#0A2A66"
+theme[free_start]="#1557D3"
 theme[free_mid]="#1359D5"
 theme[free_end]="#00E676"
 
@@ -51,11 +51,11 @@ theme[used_mid]="#1359D5"
 theme[used_end]="#FFF200"
 
 # Network
-theme[download_start]="#0A2A66"
+theme[download_start]="#1557D3"
 theme[download_mid]="#1359D5"
 theme[download_end]="#00D2FF"
 
-theme[upload_start]="#0A2A66"
+theme[upload_start]="#1557D3"
 theme[upload_mid]="#D4AF37"
 theme[upload_end]="#FFF200"
 
